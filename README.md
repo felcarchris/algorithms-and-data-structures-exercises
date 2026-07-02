@@ -11,6 +11,7 @@ This repository groups short academic exercises about classic algorithms and cor
 ## Current contents
 - `Dijkstra` -> preserved as `notebooks/original/dijkstra_shortest_path_original.ipynb`
 - `kruskal` -> preserved as `notebooks/original/kruskal_mst_original.ipynb`
+- `lista encadeada` -> preserved as `notebooks/original/linked_list_basics_original.ipynb`
 
 ## Positioning
 Materials here are presented as academic exercises and concept demonstrations. A notebook or script should move
@@ -24,9 +25,11 @@ algorithms-and-data-structures-exercises/
 |-- notebooks/
 |   `-- original/
 |       |-- dijkstra_shortest_path_original.ipynb
+|       |-- linked_list_basics_original.ipynb
 |       `-- kruskal_mst_original.ipynb
 |-- docs/
 |   |-- dijkstra_shortest_path_assessment.md
+|   |-- linked_list_basics_assessment.md
 |   `-- kruskal_mst_assessment.md
 |-- data/
 |   |-- raw/
