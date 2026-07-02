@@ -9,6 +9,7 @@ This repository groups short academic exercises about classic algorithms and cor
 - the collection creates a cleaner path for later refactoring into reusable implementations
 
 ## Current contents
+- `Dijkstra` -> preserved as `notebooks/original/dijkstra_shortest_path_original.ipynb`
 - `kruskal` -> preserved as `notebooks/original/kruskal_mst_original.ipynb`
 
 ## Positioning
@@ -22,8 +23,10 @@ algorithms-and-data-structures-exercises/
 |-- .gitignore
 |-- notebooks/
 |   `-- original/
+|       |-- dijkstra_shortest_path_original.ipynb
 |       `-- kruskal_mst_original.ipynb
 |-- docs/
+|   |-- dijkstra_shortest_path_assessment.md
 |   `-- kruskal_mst_assessment.md
 |-- data/
 |   |-- raw/
