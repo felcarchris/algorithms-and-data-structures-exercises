@@ -22,8 +22,20 @@ into a dedicated repository only when it has cleaner structure, reproducible exe
 ```text
 algorithms-and-data-structures-exercises/
 |-- README.md
+|-- requirements.txt
 |-- .gitignore
+|-- src/
+|   `-- algorithm_cases.py
+|-- tests/
+|   `-- test_algorithm_cases.py
+|-- scripts/
+|   |-- rebuild_notebooks.py
+|   `-- validate_notebook.py
 |-- notebooks/
+|   |-- algorithm_analysis_case_study.ipynb
+|   |-- dijkstra_shortest_path_case_study.ipynb
+|   |-- kruskal_mst_case_study.ipynb
+|   `-- linked_list_basics_case_study.ipynb
 |   `-- original/
 |       |-- algorithms_analysis_p1_original.ipynb
 |       |-- dijkstra_shortest_path_original.ipynb
@@ -47,3 +59,23 @@ algorithms-and-data-structures-exercises/
 - keep notebooks here when they mainly demonstrate a classroom concept or single algorithm
 - preserve original wording and notebook structure before any cleanup
 - prefer adding short explanatory notes before rewriting the implementation
+
+## Rebuilt notebooks
+
+The collection now includes four rebuilt notebooks that execute locally:
+
+- `notebooks/algorithm_analysis_case_study.ipynb`
+- `notebooks/dijkstra_shortest_path_case_study.ipynb`
+- `notebooks/kruskal_mst_case_study.ipynb`
+- `notebooks/linked_list_basics_case_study.ipynb`
+
+Validation commands:
+
+```bash
+python scripts/rebuild_notebooks.py
+pytest
+python scripts/validate_notebook.py notebooks/algorithm_analysis_case_study.ipynb
+python scripts/validate_notebook.py notebooks/dijkstra_shortest_path_case_study.ipynb
+python scripts/validate_notebook.py notebooks/kruskal_mst_case_study.ipynb
+python scripts/validate_notebook.py notebooks/linked_list_basics_case_study.ipynb
+```
